@@ -155,6 +155,10 @@ tools:
     title: 打乱字符串
     description: 确保字符串 url、文件名和 id 安全。
 
+  aes-encryption:
+    title: AES 标准加解密
+    description: 标准 AES-128/192/256 加解密工具，支持 CBC/ECB/CTR/CFB/OFB/GCM 模式、自定义/随机 IV、多种填充及 Base64/Hex 格式（兼容 OpenSSL 与 Bark）。
+
   encryption:
     title: 加密/解密文本
     description: 使用加密算法（如AES、TripleDES、Rabbit或RC4）加密和解密文本明文。

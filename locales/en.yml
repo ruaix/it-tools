@@ -157,6 +157,10 @@ tools:
     title: Slugify string
     description: Make a string url, filename and id safe.
 
+  aes-encryption:
+    title: AES encrypt / decrypt
+    description: Standard AES-128/192/256 encryption and decryption with CBC, ECB, CTR, CFB, OFB, GCM modes, custom IV, padding, and Base64/Hex formats.
+
   encryption:
     title: Encrypt / decrypt text
     description: Encrypt clear text and decrypt ciphertext using crypto algorithms like AES, TripleDES, Rabbit or RC4.
