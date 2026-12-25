@@ -30,7 +30,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build static assets
-        run: pnpm build
+        run: pnpm exec vue-tsc --noEmit && NODE_OPTIONS=--max-old-space-size=4096 pnpm exec vite build
 
       - name: Prepare minimal Docker build context
         run: |
