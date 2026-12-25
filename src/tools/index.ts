@@ -34,6 +34,7 @@ import { tool as listConverter } from './list-converter';
 import { tool as phoneParserAndFormatter } from './phone-parser-and-formatter';
 import { tool as jsonDiff } from './json-diff';
 import { tool as ipv4RangeExpander } from './ipv4-range-expander';
+import { tool as httpRequest } from './http-request';
 import { tool as httpStatusCodes } from './http-status-codes';
 import { tool as yamlToJson } from './yaml-to-json-converter';
 import { tool as jsonToYaml } from './json-to-yaml-converter';
@@ -136,6 +137,7 @@ export const toolsByCategory: ToolCategory[] = [
       slugifyString,
       htmlWysiwygEditor,
       userAgentParser,
+      httpRequest,
       httpStatusCodes,
       jsonDiff,
       safelinkDecoder,

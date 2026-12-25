@@ -133,6 +133,10 @@ tools:
     title: Crontab generator
     description: Validate and generate crontab and get the human-readable description of the cron schedule.
 
+  http-request:
+    title: HTTP request
+    description: Send HTTP/REST requests with custom query params, headers, JSON/form body, cURL export, and response inspector.
+
   http-status-codes:
     title: HTTP status codes
     description: The list of all HTTP status codes, their name, and their meaning.
